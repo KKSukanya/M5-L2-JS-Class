@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<h2>JavaScript Class</h2>
+<p>How to use a JavaScript Class.</p>
+
+<p id="student1"></p>
+<p id="student2"></p>
+
+<script>
+// Create Student class
+class Student {
+  constructor(name, year) {
+    this.name = name;
+    this.year = year;
+  }
+
+  age() {
+    const currentYear = new Date().getFullYear();
+    return currentYear - this.year;
+  }
+}
+
+// Create objects
+const student1 = new Student("Riya", 2014);
+const student2 = new Student("Tina", 2018);
+
+// Display details
+document.getElementById("student1").innerHTML =
+  "Name: " + student1.name + 
+  ", Birth Year: " + student1.year + 
+  ", Age: " + student1.age();
+
+document.getElementById("student2").innerHTML =
+  "Name: " + student2.name + 
+  ", Birth Year: " + student2.year + 
+  ", Age: " + student2.age();
+
+</script>
+
+</body>
+</html>
